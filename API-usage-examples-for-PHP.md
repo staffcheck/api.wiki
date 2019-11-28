@@ -1,6 +1,4 @@
-Staffcheck API usage examples for PHP:
-
-Staffcheck offers full 100% API coverage of all actions and operations that it performs. In fact the Staffcheck web interface actually utilizes the API itself in the background, so any operation that you can do from the UI can be easily done through the API too.
+The application offers full 100% API coverage of all actions and operations that it performs. In fact the application's web interface actually utilizes the API itself in the background, so any operation that you can do from the UI can be easily done through the API too.
 
 See the full API manual for detailed functions and arguments for each.
 
@@ -11,13 +9,13 @@ Examples using the REST / JSON protocol:
 To get started, lets define a couple helper functions to do most of the heavy lifting for us:
 ```
 //Build URL given a Class and Method to call.
-//Format is: http://{{YOUR SUBDOMAIN}}.staffcheck.com/api/json/api.php?Class=<CLASS>&Method=<METHOD>&SessionID=<SessionID>
+//Format is: http://{{YOUR DOMAIN NAME}}/api/json/api.php?Class=<CLASS>&Method=<METHOD>&SessionID=<SessionID>
 function buildURL( $class, $method, $session_id = FALSE ) {
-	global $STAFFCHECK_URL, $STAFFCHECK_SESSION_ID;
-	$url = $STAFFCHECK_URL.'?Class='.$class.'&Method='.$method;
-	if ( $session_id != '' OR $STAFFCHECK_SESSION_ID != '' ) {
+	global $URL, $SESSION_ID;
+	$url = $URL.'?Class='.$class.'&Method='.$method;
+	if ( $session_id != '' OR $SESSION_ID != '' ) {
 		if ( $session_id == '' ) {
-			$session_id = $STAFFCHECK_SESSION_ID;
+			$session_id = $SESSION_ID;
 		}
 		$url .= '&SessionID='.$session_id;
 	}
@@ -102,21 +100,21 @@ Next define some global variables that point to our server API end-point and spe
 /*
  Global variables
 */
-$STAFFCHECK_URL = 'https://{{YOUR SUBDOMAIN}}.staffcheck.com/api/json/api.php';
-$STAFFCHECK_USERNAME = 'demoadmin';
-$STAFFCHECK_PASSWORD = 'demo283920';
+$URL = 'https://{{YOUR DOMAIN NAME}}/api/json/api.php';
+$USERNAME = 'demoadmin';
+$PASSWORD = 'demo283920';
 ```
 Now we should be able to login and obtain a SESSION ID for subsequent API requests:
 ```
 //IMPORTANT: When passing separate arguments to a function the order must be maintained and proper.
 //           So when passing named key => value pairs always ensure that the order is preserved when the data is JSON encoded.
-$arguments = array( 'user_name' => $STAFFCHECK_USERNAME, 'password' => $STAFFCHECK_PASSWORD );
-$STAFFCHECK_SESSION_ID = postToURL( buildURL( 'APIAuthentication', 'Login' ), $arguments );
-if ( $STAFFCHECK_SESSION_ID == FALSE ) {
+$arguments = array( 'user_name' => $USERNAME, 'password' => $PASSWORD );
+$SESSION_ID = postToURL( buildURL( 'APIAuthentication', 'Login' ), $arguments );
+if ( $SESSION_ID == FALSE ) {
 	echo "Login Failed!\n";
 	exit;
 }
-echo "Session ID: $STAFFCHECK_SESSION_ID\n";
+echo "Session ID: $SESSION_ID\n";
 ```
 Our connection is setup now, lets grab an employee record by ID:
 ```
