@@ -52,4 +52,4 @@ If you need to filter the report based on a specific start/end date rather than 
 php export_report.php -server https://{{YOUR DOMAIN NAME}}/api/soap/api.php -username admin -password abc123 -report TimesheetSummaryReport -saved_report MySavedReport -time_period custom_date -filter start_date=01-Jan-19,end_date=31-Jan-19 timesheet_summary_report.csv csv
 ```
 
-If you wish to utilize the API directly to programmatically perform actions that are not available from the existing tools, please see our API usage examples.
+If you wish to utilize the API directly to programmatically perform actions that are not available from the existing tools, please see our [API usage examples](https://github.com/staffcheck/api/wiki/API-usage-examples-for-PHP).
