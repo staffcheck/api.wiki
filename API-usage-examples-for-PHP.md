@@ -2,7 +2,7 @@ The application offers full 100% API coverage of all actions and operations that
 
 See the full API manual for detailed functions and arguments for each.
 
-If you simply need to import or export data (ie: employees, timesheets, or reports), consider the easy to use remote command line tools.
+If you simply need to import or export data (ie: employees, timesheets, or reports), consider the easy to use [remote command line tools](https://github.com/staffcheck/api/wiki/How-to-Install-%26-Use-Remote-API-Tools).
 
 Examples using the REST / JSON protocol:
 
