@@ -1,16 +1,13 @@
 # Application API
-This wiki documents the application API. The API can be consumed by clients written in any language.
+This wiki documents the various ways of remotely interacting with the application. The RESTful JSON API can be consumed by clients written in any language. A SOAP API also exists and offers the same capabilities.
 
-Here we provide instruction on how to use the API using PHP, either directly or using the api helper files included in the repo. The rest of the pages in this wiki are auto generated class descriptions of the application. All classes are accessible via the API
-
-## API usage examples for PHP
 The application offers full 100% API coverage of all actions and operations that it performs. In fact the application's web interface actually utilizes the API itself in the background, so any operation that you can do from the UI can be easily done through the API too.
 
-See the full API manual for detailed functions and arguments for each.
+Each class that can be called from the API has its own Wiki page. See those for detailed functions and arguments for each.
 
-If you simply need to import or export data (ie: employees, timesheets, or reports), consider the easy to use remote command line tools which are described in the latter part of this document.
+If you simply need to import or export data (ie: employees, timesheets, or reports), consider the easy to use remote command line tools which are described in the latter part of this document and included in this repo.
 
-Examples using the REST / JSON protocol:
+## JSON API usage examples for PHP
 
 To get started, lets define a couple helper functions to do most of the heavy lifting for us:
 ```
