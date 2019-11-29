@@ -281,12 +281,12 @@ $result = postToURL( buildURL( 'APITimesheetSummaryReport', 'getTimesheetSummary
 echo "Report Data:\n";
 var_dump($result);
 ```
-# How to Install & Use Remote API Tools
-The server software includes all the necessary API tools to utilize the API, however in cases where you want to access the API from a remote computer, please follow these instructions.
+## How to Install & Use Remote Command Line Tools
+To simply import or export data (ie: employees, timesheets, or reports) from a remote from a remote computer without using the API directly, please follow these instructions.
 
-## Installing Remote API Tools:
+### Installing Remote Command Line Tools:
 
-Keep in mind that you will need to have PHP installed on whichever computer you wish to run these tools from and you will need the soap and openssl extension available.
+Keep in mind that you still will need to have PHP installed on whichever computer you wish to run these tools from and you will need the soap and openssl extension available.
 
 Once you have the tools extracted you can see a list of arguments for each tool by running the tool with the help flag, here is an example:
 ```
