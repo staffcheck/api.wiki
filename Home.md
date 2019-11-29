@@ -8,7 +8,6 @@ Each class that can be called from the API has its own Wiki page. See those for 
 If you simply need to import or export data (ie: employees, timesheets, or reports), consider the easy to use remote command line tools which are described in the latter part of this document and included in this repo.
 
 ## RESTful JSON API usage using PHP
-
 To get started, lets define a couple helper functions to do most of the heavy lifting for us:
 ```
 //Build URL given a Class and Method to call.
@@ -281,6 +280,12 @@ $result = postToURL( buildURL( 'APITimesheetSummaryReport', 'getTimesheetSummary
 echo "Report Data:\n";
 var_dump($result);
 ```
+See [[https://github.com/staffcheck/api/blob/master/JSON_api_client_example.php]] for an example implementation.
+
+## SOAP API usage using PHP
+
+Please see [[https://github.com/staffcheck/api/blob/master/Soap_api_client_example.php]] if you must use the Soap API. The JSON API is considered best practice for newly written API implementations as the data volume and overhead are lower.
+
 ## Installing Remote Command Line Tools:
 To simply import or export data (ie: employees, timesheets, or reports) from a remote from a remote computer without using the API directly, please follow these instructions.
 
