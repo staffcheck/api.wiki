@@ -7,7 +7,7 @@ Each class that can be called from the API has its own Wiki page. See those for 
 
 If you simply need to import or export data (ie: employees, timesheets, or reports), consider the easy to use remote command line tools which are described in the latter part of this document and included in this repo.
 
-## JSON API usage examples for PHP
+## RESTful JSON API usage using PHP
 
 To get started, lets define a couple helper functions to do most of the heavy lifting for us:
 ```
