@@ -281,10 +281,8 @@ $result = postToURL( buildURL( 'APITimesheetSummaryReport', 'getTimesheetSummary
 echo "Report Data:\n";
 var_dump($result);
 ```
-## How to Install & Use Remote Command Line Tools
+## Installing Remote Command Line Tools:
 To simply import or export data (ie: employees, timesheets, or reports) from a remote from a remote computer without using the API directly, please follow these instructions.
-
-### Installing Remote Command Line Tools:
 
 Keep in mind that you still will need to have PHP installed on whichever computer you wish to run these tools from and you will need the soap and openssl extension available.
 
@@ -292,7 +290,7 @@ Once you have the tools extracted you can see a list of arguments for each tool 
 ```
 php ./import.php --help
 ```
-## Example Usages:
+## Using Remote Command Line Tools:
 
 ### Importing Employees:
 Before using the import tool we highly recommend going through an import within the application at least once to make it easier to map your import file columns.
